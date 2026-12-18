@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>StudyFlow / Study task Manager</title>
+    <link rel="stylesheet" href="flow.css" />
+  </head>
+  <body>
+    <div class="app-container">
+      <aside class="sidebar">
+        <h2 class="logo">StudyFlow</h2>
+
+        <nav>
+          <ul>
+            <li><a href="#">Dashboard</a></li>
+            <li><a href="#">My task</a></li>
+          </ul>
+        </nav>
+      </aside>
+
+      <main class="main-content">
+        <header id="study-dashboard">
+          <h1>My Study dashboard</h1>
+          <p>Organise my learning one task at the time</p>
+        </header>
+
+        <section id="progress-section">
+          <h2>Your progress</h2>
+
+          <p>
+            Completed:
+            <span id="completed-count">0</span>
+          </p>
+
+          <p>
+            Remaining
+            <span id="remaining-count">0</span>
+          </p>
+        </section>
+
+        <!-- Task section -->
+        <section class="task-form-section">
+          <h2>Add a new task</h2>
+
+          <form action="" id="task-form">
+            <input
+              type="text"
+              id="task-input"
+              placeholder="What do you want to study?"
+            />
+
+            <button type="submit">Add Task</button>
+          </form>
+        </section>
+
+        <!-- Task-list -->
+        <section class="task-list-section">
+          <h2>My tasks</h2>
+
+          <ul id="task-list">
+            <!-- JavaScript will display tasks here -->
+          </ul>
+        </section>
+      </main>
+    </div>
+
+    <script src="flow.js"></script>
+  </body>
+</html>
